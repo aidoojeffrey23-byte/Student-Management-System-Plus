@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.template.ui.ReportController"
+            prefHeight="400.0" prefWidth="600.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #1e3c72, #2a5298);">
+
+    <VBox spacing="10" style="-fx-padding: 15;">
+        <HBox spacing="10">
+            <Button text="Import CSV"
+                    onAction="#importCsv"
+                    style="-fx-background-color: #00c6ff; -fx-text-fill: white; -fx-background-radius: 15;" />
+            <Button text="Export CSV"
+                    onAction="#exportCsv"
+                    style="-fx-background-color: #8e2de2; -fx-text-fill: white; -fx-background-radius: 15;" />
+        </HBox>
+
+        <TableView fx:id="reportTable" prefHeight="400" prefWidth="600"
+                   style="-fx-background-color: white; -fx-background-radius: 10;">
+            <columns>
+                <TableColumn fx:id="reportIdColumn" text="ID"/>
+                <TableColumn fx:id="reportNameColumn" text="Name"/>
+                <TableColumn fx:id="reportProgrammeColumn" text="Programme"/>
+                <TableColumn fx:id="reportLevelColumn" text="Level"/>
+                <TableColumn fx:id="reportGpaColumn" text="GPA"/>
+                <TableColumn fx:id="reportStatusColumn" text="Status"/>
+            </columns>
+        </TableView>
+    </VBox>
+</AnchorPane>
